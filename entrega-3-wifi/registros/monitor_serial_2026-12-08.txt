@@ -1,0 +1,45 @@
+Registro original del monitor serial de Wokwi
+Proyecto: Entrega final IoT - ESP32 + DHT22 + Wi-Fi + HTTP
+Fecha de la corrida: 2026-12-08 (hora Colombia, aprox. 20:15)
+Simulador: Wokwi (https://wokwi.com), placa ESP32 DevKit C v4, red Wokwi-GUEST
+Servidor: http://httpbin.org/post (HTTP POST con JSON, intervalo de 2 s)
+Cambios del DHT22 durante la corrida (desde el panel del sensor en Wokwi):
+  muestras 1-7: 24.0 C / 45 %   -> NORMAL
+  muestras 8-12: 35.0 C / 45 %  -> ALERTA por temperatura
+  muestras 13-18: 24.0 C / 80 % -> ALERTA por humedad
+  muestras 19-23: 22.5 C / 55 % -> NORMAL
+Texto copiado tal cual del monitor serial (sin las lineas de arranque del ESP32):
+------------------------------------------------------------------------------
+Entrega final IoT - ESP32 + DHT22 + Wi-Fi + HTTP
+Conectando a la red Wi-Fi "Wokwi-GUEST"......
+Wi-Fi conectado en 1810 ms
+  IP asignada por DHCP : 10.10.0.2
+  Mascara de subred    : 255.255.0.0
+  Puerta de enlace     : 10.0.0.1
+  Servidor DNS         : 10.0.0.1
+  MAC del ESP32        : 24:0A:C4:00:01:10
+  RSSI                 : -88 dBm
+muestra;t_ms;temp_C;hum_pct;estado;http;latencia_ms;bytes_resp;eco;ok;fallidos
+1;4292;24.0;45.0;NORMAL;200;893;600;si;1;0
+2;5969;24.0;45.0;NORMAL;200;563;600;si;2;0
+3;7870;24.0;45.0;NORMAL;200;457;600;si;3;0
+4;9830;24.0;45.0;NORMAL;200;416;600;si;4;0
+5;11817;24.0;45.0;NORMAL;200;402;600;si;5;0
+6;13637;24.0;45.0;NORMAL;200;217;600;si;6;0
+7;15565;24.0;45.0;NORMAL;200;143;600;si;7;0
+8;17671;35.0;45.0;ALERTA;200;243;600;si;8;0
+9;19892;35.0;45.0;ALERTA;200;457;600;si;9;0
+10;21957;35.0;45.0;ALERTA;200;522;602;si;10;0
+11;23770;35.0;45.0;ALERTA;200;330;602;si;11;0
+12;25727;35.0;45.0;ALERTA;200;282;602;si;12;0
+13;27987;24.0;80.0;ALERTA;200;536;602;si;13;0
+14;29808;24.0;80.0;ALERTA;200;356;602;si;14;0
+15;31952;24.0;80.0;ALERTA;200;500;602;si;15;0
+16;33739;24.0;80.0;ALERTA;200;283;602;si;16;0
+17;35929;24.0;80.0;ALERTA;200;466;602;si;17;0
+18;37910;24.0;80.0;ALERTA;200;446;602;si;18;0
+19;39813;22.5;55.0;NORMAL;200;350;602;si;19;0
+20;41924;22.5;55.0;NORMAL;200;457;602;si;20;0
+21;43978;22.5;55.0;NORMAL;200;510;602;si;21;0
+22;45771;22.5;55.0;NORMAL;200;300;602;si;22;0
+23;49306;22.5;55.0;NORMAL;200;1830;602;si;23;0
